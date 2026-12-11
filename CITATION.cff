@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this pipeline, please cite the software and accompanying manuscript."
+title: "Thai Beetle Metabarcoding: A DNA-based inventory of Coleoptera in Thailand using a phylogenetic framework for biodiversity assessment"
+license: MIT
+repository-code: "https://github.com/OunjaiS/thai-beetle-metabarcoding"
+authors:
+  - family-names: Ounjai
+    given-names: Sarawut
+    orcid: "https://orcid.org/0000-0002-9961-8825"
+  - family-names: Liu
+    given-names: H.
+  - family-names: Tanasarnpaiboon
+    given-names: S.
+  - family-names: Buddhachat
+    given-names: K.
+  - family-names: Phumthum
+    given-names: M.
+  - family-names: Vogler
+    given-names: Alfried P.
